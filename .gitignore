@@ -292,3 +292,6 @@ __pycache__/
 *.xsd.cs
 /sample/iqoptionapi.sample/appsettings.Debug.json
 /tests/iqoptionapi.unit/appsettings.Debug.json
+
+# BenchmarkDotNet results
+BenchmarkDotNet.Artifacts/
